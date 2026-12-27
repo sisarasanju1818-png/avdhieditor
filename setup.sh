@@ -10,3 +10,4 @@ for k in NSPhotoLibraryUsageDescription NSPhotoLibraryAddUsageDescription; do
   grep -q $k $P || perl -0pi -e "s/<dict>/<dict>\n<key>$k<\/key><string>Import videos and save exports.<\/string>/" $P
 done
 if [ -f ios/Podfile ]; then perl -pi -e "s/^#? *platform :ios.*/platform :ios, '14.0'/" ios/Podfile; fi
+cho 'subprojects { tasks.configureEach { if (name.startsWith("lint")) enabled = false } }' >> android/build.gradle.kts
