@@ -9,7 +9,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:video_player/video_player.dart';
 import 'core.dart';
 
-lib/void main() => runApp(MaterialApp(
+void main() => runApp(MaterialApp(
     title: 'AVDHI EDITOR',
     theme: ThemeData.dark(useMaterial3: true),
     home: const Editor()));
